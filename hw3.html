@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HW03 · Personal Homepage + IIS | ภาคิน โภชนพาณิชย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ชื่</span>
+      ภาคิน โภชนพาณิชย์
+    </a>
+    <nav class="tabs" aria-label="เมนูหลัก">
+      <a href="index.html">Home</a>
+      <a href="about.aspx">About</a>
+      <a href="cv.html">CV</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.aspx">Contact</a>
+      <a href="guestbook.aspx">Guestbook</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem;">
+    <p class="breadcrumb"><a href="portfolio.html">Portfolio</a> / HW03</p>
+    <span class="eyebrow">HW03</span>
+    <h1>Personal Homepage + IIS + Cloud</h1>
+    <p class="lead" style="max-width:60ch;">
+      เว็บไซต์ที่คุณกำลังดูอยู่นี่แหละคือผลงานชิ้นนี้ — เว็บไซต์ส่วนตัวแบบหลายหน้า
+      พัฒนาด้วย HTML5 และ CSS ล้วน ๆ (ไม่ใช้เฟรมเวิร์ก) แล้ว deploy ทั้งบน IIS ภายในเครื่อง
+      และบนบริการ Cloud แบบสาธารณะ
+    </p>
+  </section>
+
+  
+
+  <section class="container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>รายละเอียดงาน</h3>
+        <p>เว็บไซต์ 8 หน้า ได้แก่ Home, About, CV, Portfolio, Contact และหน้ารายละเอียดผลงานอีก 3 หน้า
+        ทุกหน้ามีเมนูเดียวกัน จัดหน้าด้วย CSS Flexbox / Grid</p>
+      </div>
+      <div class="card">
+        <h3>สิ่งที่ได้เรียนรู้</h3>
+        <p>การวางโครงสร้างเว็บไซต์หลายหน้าให้สอดคล้องกัน การตั้งค่า IIS บน Windows
+        และการ deploy เว็บไซต์ Static ขึ้น Cloud ให้เข้าถึงได้จริง</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1.5rem;">
+      <h3>ข้อมูลการ Deploy</h3>
+      <p style="margin-bottom:0;">
+        <strong>Local (IIS):</strong> http://localhost:8080<br>
+        <strong>Cloud:</strong>https://meentew.github.io/-EX8/ <span style="color:var(--paper-dim);"></span>
+      </p>
+    </div>
+
+    <div class="card-actions" style="margin-top:1.5rem;">
+      <a class="btn btn-ghost btn-small" href="assets/hw3.rar" download>Download ไฟล์งาน</a>
+      <a class="btn btn-ghost btn-small" href="portfolio.html">← กลับไปหน้า Portfolio</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span><span class="status-dot"></span>เว็บไซต์นี้ทำงานปกติ</span>
+    <span>&copy; 2026 ภาคิน โภชนพาณิชย์ · รหัสนักศึกษา 6850301004</span>
+  </div>
+</footer>
+
+</body>
+</html>

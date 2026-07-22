@@ -1,0 +1,15 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ภาพตัวอย่างผลงาน">
+  <rect width="480" height="300" rx="12" fill="#24413d"/>
+  <rect x="24" y="24" width="432" height="36" rx="6" fill="#142523"/>
+  <circle cx="42" cy="42" r="5" fill="#d9704f"/>
+  <circle cx="58" cy="42" r="5" fill="#e8a33d"/>
+  <circle cx="74" cy="42" r="5" fill="#7fbf8f"/>
+  <rect x="24" y="76" width="200" height="16" rx="4" fill="#e8a33d" opacity="0.8"/>
+  <rect x="24" y="104" width="320" height="10" rx="3" fill="#cfd6cd" opacity="0.5"/>
+  <rect x="24" y="122" width="280" height="10" rx="3" fill="#cfd6cd" opacity="0.5"/>
+  <rect x="24" y="140" width="300" height="10" rx="3" fill="#cfd6cd" opacity="0.5"/>
+  <rect x="24" y="170" width="130" height="90" rx="8" fill="#142523"/>
+  <rect x="168" y="170" width="130" height="90" rx="8" fill="#142523"/>
+  <rect x="312" y="170" width="144" height="90" rx="8" fill="#142523"/>
+  <text x="240" y="222" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" fill="#cfd6cd">PROJECT SCREENSHOT</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="รูปนักศึกษา (ตัวอย่าง)">
+  <rect width="320" height="320" rx="14" fill="#1c3532"/>
+  <circle cx="160" cy="120" r="58" fill="#2f544e"/>
+  <circle cx="160" cy="110" r="34" fill="#e8a33d"/>
+  <path d="M80 260c8-52 48-84 80-84s72 32 80 84z" fill="#e8a33d" opacity="0.85"/>
+  <text x="160" y="300" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" fill="#cfd6cd">STUDENT PHOTO</text>
+</svg>

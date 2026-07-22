@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงานการบ้าน | ภาคิน โภชนพาณิชย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ติว</span>
+      ภาคิน โภชนพาณิชย์
+    </a>
+    <nav class="tabs" aria-label="เมนูหลัก">
+      <a href="index.html">Home</a>
+      <a href="about.aspx">About</a>
+      <a href="cv.html">CV</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.aspx">Contact</a>
+      <a href="guestbook.aspx">Guestbook</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem;">
+    <span class="eyebrow">Portfolio</span>
+    <h1>ผลงานการบ้านทั้งหมด</h1>
+    <p class="lead" style="max-width:60ch;">
+      รวมการบ้านทุกชิ้นของวิชานี้ แต่ละการ์ดมีปุ่ม View สำหรับดูรายละเอียด
+      และปุ่ม Download สำหรับดาวน์โหลดไฟล์งาน
+      <!-- วิธีเพิ่มการบ้านใหม่: คัดลอกทั้งบล็อก <article class="card"> ด้านล่าง 1 ชุด
+           แล้วแก้ไข หัวข้อ / คำอธิบาย / ลิงก์ View / ลิงก์ Download ให้ตรงกับงานใหม่ -->
+    </p>
+  </section>
+
+  <section class="container">
+    <div class="grid grid-3">
+
+      <article class="card">
+
+        <div class="tag-row">
+          <span class="tag">HW01</span>
+          <span class="tag">HTML5</span>
+        </div>
+        <h3>Static HTML Page</h3>
+        <p>เว็บเพจแรกที่ใช้ HTML5 ล้วน จัดโครงสร้างเนื้อหาแบบ Semantic</p>
+        <p style="font-family:var(--font-mono); font-size:0.75rem; color:var(--paper-dim); margin-bottom:0.8rem;">ส่งงานเมื่อ 3 มิ.ย. 2569</p>
+        <p class="extra-detail" style="display:none; font-size:0.85rem; color:var(--paper-dim);">ใช้แท็ก Semantic เช่น header, main, section, footer และผ่านการตรวจสอบด้วย W3C Validator แล้ว</p>
+        <div class="card-actions">
+          <a class="btn btn-primary btn-small" href="hw1.html">View</a>
+          <a class="btn btn-ghost btn-small" href="assets/hw1.zip" download>Download</a>
+          <button type="button" class="btn btn-ghost btn-small toggle-detail-btn" onclick="toggleCardDetail(this)">ดูเพิ่มเติม</button>
+        </div>
+      </article>
+
+      <article class="card">
+
+        <div class="tag-row">
+          <span class="tag">HW02</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Flexbox</span>
+        </div>
+        <h3>CSS Layout with Flexbox</h3>
+        <p>ฝึกจัดวางองค์ประกอบหน้าเว็บด้วย Flexbox และ Responsive Design</p>
+        <p style="font-family:var(--font-mono); font-size:0.75rem; color:var(--paper-dim); margin-bottom:0.8rem;">ส่งงานเมื่อ 17 มิ.ย. 2569</p>
+        <p class="extra-detail" style="display:none; font-size:0.85rem; color:var(--paper-dim);">ใช้ Flexbox จัดเมนูและเนื้อหา พร้อม Media Query ให้รองรับหน้าจอมือถือ</p>
+        <div class="card-actions">
+          <a class="btn btn-primary btn-small" href="hw2.html">View</a>
+          <a class="btn btn-ghost btn-small" href="assets/hw2.zip" download>Download</a>
+          <button type="button" class="btn btn-ghost btn-small toggle-detail-btn" onclick="toggleCardDetail(this)">ดูเพิ่มเติม</button>
+        </div>
+      </article>
+
+      <article class="card">
+
+        <div class="tag-row">
+          <span class="tag">HW03</span>
+          <span class="tag">IIS</span>
+          <span class="tag">Cloud</span>
+        </div>
+        <h3>Personal Homepage + IIS</h3>
+        <p>เว็บไซต์ส่วนตัวหลายหน้า พร้อม deploy บน IIS และ Cloud (งานชิ้นนี้)</p>
+        <p style="font-family:var(--font-mono); font-size:0.75rem; color:var(--paper-dim); margin-bottom:0.8rem;">ส่งงานเมื่อ 8 ก.ค. 2569</p>
+        <p class="extra-detail" style="display:none; font-size:0.85rem; color:var(--paper-dim);">รันบน IIS พอร์ต 8080 ในเครื่อง และ deploy ขึ้น Cloud ให้เข้าถึงได้จริงผ่าน Public URL</p>
+        <div class="card-actions">
+          <a class="btn btn-primary btn-small" href="hw3.html">View</a>
+          <a class="btn btn-ghost btn-small" href="assets/hw3.zip" download>Download</a>
+          <button type="button" class="btn btn-ghost btn-small toggle-detail-btn" onclick="toggleCardDetail(this)">ดูเพิ่มเติม</button>
+        </div>
+      </article>
+
+      <!-- เพิ่มการบ้านชิ้นถัดไปโดยคัดลอก <article class="card">...</article> มาวางต่อจากบรรทัดนี้ -->
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span><span class="status-dot"></span>เว็บไซต์นี้ทำงานปกติ</span>
+    <span>&copy; 2026 ภาคิน โภชนพาณิชย์ · รหัสนักศึกษา 6850301004</span>
+  </div>
+</footer>
+
+<script>
+  // JavaScript: แสดง/ซ่อนรายละเอียดเพิ่มเติมของแต่ละการ์ดผลงาน
+  function toggleCardDetail(btn) {
+    var card = btn.closest('.card');
+    var detail = card.querySelector('.extra-detail');
+    var isHidden = detail.style.display === 'none';
+    detail.style.display = isHidden ? 'block' : 'none';
+    btn.textContent = isHidden ? 'ซ่อนรายละเอียด' : 'ดูเพิ่มเติม';
+  }
+</script>
+
+</body>
+</html>

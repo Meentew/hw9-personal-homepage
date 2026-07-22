@@ -1,0 +1,14 @@
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ภาพประกอบโต๊ะทำงาน">
+  <rect width="600" height="260" rx="14" fill="#1c3532"/>
+  <rect x="40" y="160" width="520" height="12" rx="6" fill="#142523"/>
+  <rect x="80" y="60" width="140" height="100" rx="8" fill="#24413d"/>
+  <rect x="96" y="76" width="108" height="10" rx="3" fill="#e8a33d" opacity="0.8"/>
+  <rect x="96" y="96" width="80" height="8" rx="3" fill="#cfd6cd" opacity="0.5"/>
+  <rect x="96" y="112" width="90" height="8" rx="3" fill="#cfd6cd" opacity="0.5"/>
+  <circle cx="330" cy="110" r="46" fill="#e8a33d" opacity="0.85"/>
+  <rect x="410" y="70" width="120" height="90" rx="8" fill="#2f544e"/>
+  <rect x="426" y="90" width="88" height="8" rx="3" fill="#cfd6cd" opacity="0.6"/>
+  <rect x="426" y="106" width="60" height="8" rx="3" fill="#cfd6cd" opacity="0.6"/>
+  <rect x="426" y="122" width="70" height="8" rx="3" fill="#cfd6cd" opacity="0.6"/>
+  <text x="300" y="220" text-anchor="middle" font-family="Kanit, sans-serif" font-size="18" fill="#f2efe6">Learning by building</text>
+</svg>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HW02 · CSS Layout with Flexbox | ภาคิน โภชนพาณิชย์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ติว</span>
+      ภาคิน โภชนพาณิชย์
+    </a>
+    <nav class="tabs" aria-label="เมนูหลัก">
+      <a href="index.html">Home</a>
+      <a href="about.aspx">About</a>
+      <a href="cv.html">CV</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.aspx">Contact</a>
+      <a href="guestbook.aspx">Guestbook</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container" style="padding-top:3rem;">
+    <p class="breadcrumb"><a href="portfolio.html">Portfolio</a> / HW02</p>
+    <span class="eyebrow">HW02</span>
+    <h1>CSS Layout with Flexbox</h1>
+    <p class="lead" style="max-width:60ch;">
+      ต่อยอดจาก HW01 ด้วยการใส่ CSS เข้าไปจัดหน้าตา ฝึกใช้ Flexbox เพื่อจัดวางองค์ประกอบ
+      และทำให้หน้าเว็บรองรับหน้าจอขนาดต่าง ๆ (Responsive Design)
+    </p>
+  </section>
+
+  <section class="container">
+  </section>
+
+  <section class="container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>รายละเอียดงาน</h3>
+        <p>นำหน้าเว็บจาก HW01 มาจัดหน้าตาใหม่ด้วย CSS ใช้ Flexbox จัดเมนูและเนื้อหาให้เป็นระเบียบ พร้อมกำหนดสี ฟอนต์ และระยะห่าง</p>
+      </div>
+      <div class="card">
+        <h3>สิ่งที่ได้เรียนรู้</h3>
+        <p>การใช้ Flexbox จัดวางองค์ประกอบ การเขียน Media Query เพื่อรองรับมือถือ และการตรวจสอบผ่าน CSS Validator</p>
+      </div>
+    </div>
+    <div class="card-actions" style="margin-top:1.5rem;">
+      <a class="btn btn-ghost btn-small" href="assets/hw2.rar" download>Download ไฟล์งาน</a>
+      <a class="btn btn-ghost btn-small" href="portfolio.html">← กลับไปหน้า Portfolio</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span><span class="status-dot"></span>เว็บไซต์นี้ทำงานปกติ</span>
+    <span>&copy; 2026 ภาคิน โภชนพาณิชย์ · รหัสนักศึกษา 6850301004</span>
+  </div>
+</footer>
+
+</body>
+</html>
